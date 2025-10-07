@@ -1,0 +1,18 @@
+# Information
+# Format: Name, BPM, Length(sec)
+Megalovania_short,120,10
+
+# Format: BeatNumber,Lane,NoteType,Duration
+# BeatNumber: When the note appears (in beats)
+# Lane: Which lane/button (1, 2, 3, 4)
+# NoteType: 0 = normal, 1 = hold
+# Duration: For hold notes, how many beats to hold (0 for regular notes)
+
+0.0,1,0,0
+1.0,1,0,0
+2.0,1,0,0
+3.0,1,0,0
+4.0,1,0,0
+5.0,1,0,0
+6.0,1,0,0
+7.0,1,0,0

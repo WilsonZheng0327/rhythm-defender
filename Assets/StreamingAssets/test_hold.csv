@@ -1,0 +1,23 @@
+# Megalovania test sheet
+Megalovania,120,316
+
+# Format: BeatNumber,Lane,NoteType,Duration
+# BeatNumber: When the note appears (in beats)
+# Lane: Which lane/button (1, 2, 3, 4)
+# NoteType: 0 = normal, 1 = hold
+# Duration: For hold notes, how many beats to hold (0 for regular notes)
+
+
+0,3,1,3
+#4,3,1,3
+8,3,1,3
+#12,3,1,3
+16,3,1,3
+#20,3,1,3
+24,3,1,3
+#28,3,1,3
+32,3,1,3
+#36,3,1,3
+40,3,1,3
+#44,3,1,3
+48,3,1,3

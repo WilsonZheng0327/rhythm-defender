@@ -1,0 +1,254 @@
+fileFormatVersion: 2
+guid: 224fce5714b747745b09d48f89dc19a0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Light_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71c064f24801aeb4eac0661578d268d4
+      internalID: -683122706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Light_30
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 112
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7de7b0c8ae7d8ce49bb64bc31b8404cd
+      internalID: 902998677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Light_0: 142896455
+      Light_1: 2130712409
+      Light_10: 1525592516
+      Light_11: -1281549907
+      Light_12: -2000198573
+      Light_13: -24779894
+      Light_14: 313192395
+      Light_15: 1101162368
+      Light_16: 1431848135
+      Light_17: 1099521651
+      Light_18: -1098437440
+      Light_19: 1462909731
+      Light_2: 616206318
+      Light_20: 1241639053
+      Light_21: 442428970
+      Light_22: -324522041
+      Light_23: -944598053
+      Light_24: -1597206766
+      Light_25: -1331011511
+      Light_26: 481682175
+      Light_27: -424758100
+      Light_28: 1873717761
+      Light_29: -1060752345
+      Light_3: 598146994
+      Light_30: 902998677
+      Light_31: -322558590
+      Light_32: -1889448014
+      Light_33: 305376740
+      Light_34: 1789400801
+      Light_35: 1723371515
+      Light_36: -281524984
+      Light_37: -1302627495
+      Light_38: 1511213017
+      Light_39: 1952643390
+      Light_4: 513453397
+      Light_40: -573584406
+      Light_41: 578803573
+      Light_42: 963855056
+      Light_43: 532830168
+      Light_44: 2084854160
+      Light_45: -1644148734
+      Light_46: -1320614336
+      Light_47: -1832301913
+      Light_48: -1072701847
+      Light_49: 1316762628
+      Light_5: -1512771587
+      Light_50: -937709467
+      Light_51: 545889554
+      Light_52: -888092889
+      Light_53: -1550354764
+      Light_54: -425795831
+      Light_55: -1282257667
+      Light_56: 1349150846
+      Light_57: 262701444
+      Light_58: 1938618468
+      Light_59: -1881024744
+      Light_6: 651299238
+      Light_60: -259364283
+      Light_61: 82126818
+      Light_62: 1474434439
+      Light_63: -1676479701
+      Light_64: 177208998
+      Light_65: -736792616
+      Light_66: 31582903
+      Light_67: -1428055772
+      Light_68: 1297924379
+      Light_69: 2016198806
+      Light_7: 268278025
+      Light_70: -1215544059
+      Light_71: 1132208791
+      Light_72: -60449766
+      Light_73: -1110293361
+      Light_74: 837768136
+      Light_75: 863977930
+      Light_76: 1096721629
+      Light_77: -1340317958
+      Light_78: -769931865
+      Light_79: -1392635717
+      Light_8: -264983830
+      Light_80: -624359652
+      Light_81: 234488738
+      Light_82: -1852846231
+      Light_83: -242262642
+      Light_84: -1328187434
+      Light_85: -744113743
+      Light_86: 1483199078
+      Light_87: 777727805
+      Light_88: 1086418250
+      Light_89: 1213744828
+      Light_9: -683122706
+      Light_90: 1750468487
+      Light_91: 1464496414
+      Light_92: 98386602
+      Light_93: -1482393970
+      Light_94: -1648190255
+      Light_95: -949537272
+      Light_96: 1341520330
+      Light_97: 1602516894
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
