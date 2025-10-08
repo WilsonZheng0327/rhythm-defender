@@ -1,5 +1,5 @@
 # Rhythm Defender
-Rhythm game in a RPG setting
+Rhythm game in a RPG setting created in Unity
 
 ## Demo
 ![Gameplay demo](https://github.com/WilsonZheng0327/rhythm-defender/blob/main/RhythmDemo.gif)
