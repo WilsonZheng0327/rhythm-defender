@@ -1,7 +1,10 @@
-**Rhythm Defender**
-
+# Rhythm Defender
 Rhythm game in a RPG setting
 
+## Demo
+![Gameplay demo](https://github.com/WilsonZheng0327/rhythm-defender/blob/main/RhythmDemo.gif)
+
+## Running in Unity
 
 START SCENE: MainWorld  
 
@@ -9,9 +12,9 @@ If just want to test rhythm game portion: RhythmGame
 - Assets/StreamingAssets/ holds all available music
 - change the string variable in Assets/Scenes/GameSettings.cs to change music
 
-IMPORTANT:  
+## Gameplay Notice
 
-The rhythm game portion has not been perfected. There is some lag when the song starts playing, and this lag is different depending on the MACHINE, as well as the SONG. Sorry if it doesn't feel on beat, we tried our best to find a solution.  
+The audio-gameplay alignment has not been perfected. There could be some lag when the song starts playing, and this lag is different depending on the MACHINE, as well as the SONG.
 
 To manually adjust to this offset, refer to Assets/Scripts/GameManager.cs:320  
 
